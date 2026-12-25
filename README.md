@@ -4,6 +4,14 @@ Sistema integral de gestión de salud de pacientes, compuesto por una app móvil
 
 > 📱 **Android** · 🖥️ **Panel web** · ⚙️ **API** · 🌐 **Landing**
 
+**Demo:** https://project-doc-nine.vercel.app/
+
+## Capturas
+
+| Registro de usuario | Pantalla principal |
+|---|---|
+| ![Registro de usuario](doc-web/public/screenshots/image5.png) | ![Pantalla principal](doc-web/public/screenshots/image6.png) |
+
 ## 🧩 Arquitectura
 
 El proyecto está organizado en cuatro subsistemas:
